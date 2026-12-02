@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 ## Referências e aprendizados
 
@@ -13,3 +14,6 @@ Estudando o projeto original, aprendi a utilizar JavaScript para validar informa
 
 Aproveitei esse conhecimento no meu próprio sistema de cadastro de alunos, criando verificações para os campos de nome e e-mail.
 
+=======
+# meu-sistema-alunos
+>>>>>>> d9621a8fcd4a9aea1d30b37a398fb35c2f687639
