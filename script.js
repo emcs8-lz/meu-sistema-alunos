@@ -1,30 +1,34 @@
 
-const formulario = document.getElementById("formAluno");
+const form = document.getElementById("formAluno");
 const lista = document.getElementById("listaAlunos");
 
-let alunos = [];
+form.addEventListener("submit", function(event) {
 
-formulario.addEventListener("submit", function(event) {
     event.preventDefault();
 
-    const nome = document.getElementById("nome").value.trim();
-    const email = document.getElementById("email").value.trim();
+    const nome = document.getElementById("nome").value;
+    const matricula = document.getElementById("matricula").value;
+    const email = document.getElementById("email").value;
+    const telefone = document.getElementById("telefone").value;
+    const curso = document.getElementById("curso").value;
+    const nascimento = document.getElementById("nascimento").value;
 
-    if (!nome || !email) {
-        alert("Preencha todos os campos!");
-        return;
-    }
+    const aluno = document.createElement("li");
 
-    alunos.push({ nome, email });
+    aluno.innerHTML = `
+        <strong>Nome:</strong> ${nome}<br>
+        <strong>Matrícula:</strong> ${matricula}<br>
+        <strong>E-mail:</strong> ${email}<br>
+        <strong>Telefone:</strong> ${telefone}<br>
+        <strong>Curso:</strong> ${curso}<br>
+        <strong>Nascimento:</strong> ${nascimento}
+        <hr>
+    `;
 
-    lista.innerHTML = "";
+    lista.appendChild(aluno);
 
-    alunos.forEach(function(aluno) {
-        const item = document.createElement("li");
-        item.textContent = aluno.nome + " - " + aluno.email;
-        lista.appendChild(item);
-    });
+    form.reset();
 
-    formulario.reset();
     alert("Aluno cadastrado com sucesso!");
+
 });
