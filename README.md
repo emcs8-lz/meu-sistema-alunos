@@ -1,18 +1,15 @@
 
-# Meu Sistema de Cadastro de Alunos
+## Referências e aprendizados
 
-Projeto desenvolvido para cadastrar e organizar informações de alunos.
+### Projeto original
+https://github.com/greeshsutar/Student-Registration-WebApp
 
-## Tecnologias utilizadas
-- HTML
-- CSS
-- JavaScript
+### Meu Fork
+https://github.com/emcs8-lz/Student-Registration-WebApp
 
-## Funcionalidades
-- Cadastro de alunos.
-- Validação dos campos.
-- Exibição dos alunos cadastrados.
+### O que aproveitei do projeto
 
-## Aprendizado
-O projeto foi desenvolvido com base nos conhecimentos adquiridos
-ao estudar outro sistema de cadastro de alunos.
+Estudando o projeto original, aprendi a utilizar JavaScript para validar informações preenchidas em formulários.
+
+Aproveitei esse conhecimento no meu próprio sistema de cadastro de alunos, criando verificações para os campos de nome e e-mail.
+
